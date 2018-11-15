@@ -4,7 +4,7 @@
 
 [Shino](https://github.com/Wobniarart/Markdown/wiki/Shino)
 
-[Shiro](https://github.com/Wobniarart/Markdown/wiki/Shiro)
+[https://github.com/Wobniarart/Markdown/blob/master/Footage/shiro.png](https://github.com/Wobniarart/Markdown/wiki/Shiro)
 
 [Jibril](https://github.com/Wobniarart/Markdown/wiki/Jibril)
 
