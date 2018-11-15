@@ -1,0 +1,1 @@
+![](https://github.com/Wobniarart/Markdown/blob/master/Footage/shiro.png)
