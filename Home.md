@@ -6,7 +6,7 @@
 
 [![](https://github.com/Wobniarart/Markdown/blob/master/Footage/shiro.png)](https://github.com/Wobniarart/Markdown/wiki/Shiro)
 
-[Jibril](https://github.com/Wobniarart/Markdown/wiki/Jibril)
+[![](https://github.com/Wobniarart/Markdown/blob/master/Footage/u5CAxa7o_400x400.png)](https://github.com/Wobniarart/Markdown/wiki/Jibril)
 
-[Yuno](https://github.com/Wobniarart/Markdown/wiki/Yuno)
+[![](https://github.com/Wobniarart/Markdown/blob/master/Footage/260113131031212.png)](https://github.com/Wobniarart/Markdown/wiki/Yuno)
 
